@@ -1,0 +1,14 @@
+{
+  "intents": [
+    {
+      "tag": "flu",
+      "patterns": ["fever", "cough", "body ache"],
+      "responses": ["You might have flu. Please rest and stay hydrated."]
+    },
+    {
+      "tag": "cold",
+      "patterns": ["sneezing", "runny nose", "congestion"],
+      "responses": ["It sounds like you have a common cold."]
+    }
+  ]
+}
